@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "powershellx"
+message: "Research prototype; not peer reviewed. Cite an exact commit until a release exists."
+type: software
+abstract: >-
+  The reference implementation of research track R6 of the Windows AOT working
+  paper: the shell and the management surface. A typed, shell-neutral schema of
+  management operations and preregistered measurements on the paper's baseline
+  machine. Nothing is built yet.
+authors:
+  - name: "Paweł Potępa"
+repository-code: "https://github.com/clickbytes/powershellx"
+license: CC0-1.0
